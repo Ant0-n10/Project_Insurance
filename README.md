@@ -25,7 +25,9 @@ O projeto também tem como finalidade aplicar conceitos de desenvolvimento de so
 | Pandas       | Manipulação e análise dos dados          |
 | Plotly       | Criação de gráficos interativos          |
 | Git e GitHub | Versionamento e gerenciamento do projeto |
-| WSL Ubuntu   | Ambiente de desenvolvimento              |
+
+ [Opcional]| Anaconda     | Ambiente de desenvolvimento              |
+ [Opcional]| WSL Ubuntu   | Ambiente de desenvolvimento              |
 
 ## Funcionalidades Planejadas
 
@@ -60,7 +62,7 @@ projeto_insurence/
 
 ## Ambiente de Desenvolvimento
 
-O projeto será desenvolvido utilizando Python e um ambiente virtual para gerenciamento das dependências.
+O projeto será desenvolvido utilizando Python/Anaconda e um ambiente virtual para gerenciamento das dependências.
 
 ### Instalação
 
@@ -81,6 +83,32 @@ Ative o ambiente:
 
 ```bash
 source .venv/bin/activate
+```
+
+Instale as dependências:
+
+```bash
+pip install -r requirements.txt
+```
+
+### Executar a aplicação
+
+Após a implementação da aplicação, execute:
+
+```bash
+streamlit run app.py
+```
+Se optar por fazer o projeto com o Conda para gerenciamento do ambiente virtual e das dependências.
+Crie o ambiente Conda:
+
+```bash
+conda create -n insurance python=3.12
+```
+
+Ative o ambiente:
+
+```bash
+conda activate insurance
 ```
 
 Instale as dependências:
